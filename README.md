@@ -83,14 +83,14 @@
 
 ### 方式一：下载 Universal DMG（推荐）
 
-1. 前往 [GitHub Releases](https://github.com/shangzz2004-glitch/Nook/releases/latest) 下载 `Nook-1.4.0-macOS-通用版.dmg`（及可选 `.sha256` 校验文件）。
+1. 前往 [GitHub Releases](https://github.com/shangzz2004-glitch/Nook/releases/latest) 下载 `Nook-1.4.0-macOS-Universal.dmg`（及可选 `.sha256` 校验文件）。
 2. 双击镜像，将 **Nook.app** 拖入 **Applications（应用程序）** 文件夹。
 3. 打开 **Nook**，点击右上角 `＋ → 关联项目文件夹` 选择电脑或移动硬盘中的项目目录。
 
 校验下载完整性（可选）：
 
 ```bash
-shasum -a 256 -c Nook-1.4.0-macOS-通用版.dmg.sha256
+shasum -a 256 -c Nook-1.4.0-macOS-Universal.dmg.sha256
 ```
 
 > [!NOTE]

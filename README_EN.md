@@ -81,7 +81,7 @@ Requires **macOS 14 Sonoma or later**. The universal binary runs natively on bot
 
 ### Download Universal DMG
 
-1. Download `Nook-1.4.0-macOS-通用版.dmg` from [GitHub Releases](https://github.com/shangzz2004-glitch/Nook/releases/latest).
+1. Download `Nook-1.4.0-macOS-Universal.dmg` from [GitHub Releases](https://github.com/shangzz2004-glitch/Nook/releases/latest).
 2. Open the DMG and drag **Nook.app** into **Applications**.
 3. Launch **Nook** and link your first project folder via `+ → 关联项目文件夹`.
 
